@@ -1,5 +1,5 @@
 {% set name = "jupyter-secrets-manager" %}
-{% set version = "0.5.1" %}
+{% set version = "0.6.0" %}
 {% set python_min = "3.9" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/jupyter_secrets_manager-{{ version }}.tar.gz
-  sha256: 7583a5416a349e98ea37daef24d1346a8437567c4bc7ef75e2d7c4520216e338
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/jupyter_secrets_manager-{{ version }}.tar.gz
+  sha256: 111542a1c86230e0bdc1fbcc36ac4762a994887f4da5f572dddf8ca0cc1bcba8
 
 build:
   noarch: python
